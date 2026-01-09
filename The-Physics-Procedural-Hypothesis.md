@@ -1,5 +1,7 @@
 Welcome to the voynich-procedural-decoder wiki!
 
+The Physics/Procedural Hypothesis
+
 Traditional Voynich analysis assumes the text is a natural language (like Latin, Italian, or English) encrypted with a substitution cipher. This project operates on a different set of axioms.
 Core Axioms
 
